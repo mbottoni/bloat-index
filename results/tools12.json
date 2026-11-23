@@ -269,12 +269,12 @@
       "note": "Role/goal/backstory fields are mandatory, and are kept as short as the API allows.",
       "ok": true,
       "error": "",
-      "n_deps": 137,
-      "install_bytes": 802329283,
-      "import_ms": 2576.1,
+      "n_deps": 119,
+      "install_bytes": 604964370,
+      "import_ms": 1111.6,
       "import_ms_range": [
-        2575.0,
-        2598.9
+        1095.3,
+        1176.2
       ],
       "loc": 51,
       "install_seconds": 0.0,
@@ -414,11 +414,11 @@
       "ok": true,
       "error": "",
       "n_deps": 44,
-      "install_bytes": 71492885,
-      "import_ms": 555.6,
+      "install_bytes": 72143070,
+      "import_ms": 376.8,
       "import_ms_range": [
-        548.7,
-        559.1
+        374.3,
+        387.2
       ],
       "loc": 51,
       "install_seconds": 0.0,
@@ -558,11 +558,11 @@
       "ok": true,
       "error": "",
       "n_deps": 69,
-      "install_bytes": 184002132,
-      "import_ms": 983.4,
+      "install_bytes": 184712335,
+      "import_ms": 695.2,
       "import_ms_range": [
-        973.5,
-        994.4
+        670.8,
+        731.8
       ],
       "loc": 47,
       "install_seconds": 0.0,
@@ -702,11 +702,11 @@
       "ok": true,
       "error": "",
       "n_deps": 14,
-      "install_bytes": 19974403,
-      "import_ms": 381.0,
+      "install_bytes": 20008941,
+      "import_ms": 241.0,
       "import_ms_range": [
-        376.9,
-        405.5
+        233.0,
+        255.7
       ],
       "loc": 28,
       "install_seconds": 0.0,
@@ -846,11 +846,11 @@
       "ok": true,
       "error": "",
       "n_deps": 26,
-      "install_bytes": 42280031,
-      "import_ms": 483.7,
+      "install_bytes": 42800859,
+      "import_ms": 339.0,
       "import_ms_range": [
-        481.3,
-        488.1
+        335.1,
+        346.6
       ],
       "loc": 46,
       "install_seconds": 0.0,
@@ -990,11 +990,11 @@
       "ok": true,
       "error": "",
       "n_deps": 35,
-      "install_bytes": 70500584,
-      "import_ms": 297.6,
+      "install_bytes": 70672667,
+      "import_ms": 242.6,
       "import_ms_range": [
-        295.1,
-        300.6
+        196.8,
+        263.7
       ],
       "loc": 59,
       "install_seconds": 0.0,

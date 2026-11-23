@@ -269,15 +269,15 @@
       "note": "Role/goal/backstory fields are mandatory, and are kept as short as the API allows.",
       "ok": true,
       "error": "",
-      "n_deps": 137,
-      "install_bytes": 802329283,
-      "import_ms": 2609.2,
+      "n_deps": 119,
+      "install_bytes": 604964370,
+      "import_ms": 1353.1,
       "import_ms_range": [
-        2559.5,
-        4700.6
+        1300.0,
+        2808.3
       ],
       "loc": 51,
-      "install_seconds": 2.1,
+      "install_seconds": 2.0,
       "tokens": {
         "n_requests": {
           "median": 2,
@@ -414,14 +414,14 @@
       "ok": true,
       "error": "",
       "n_deps": 44,
-      "install_bytes": 71492885,
-      "import_ms": 553.6,
+      "install_bytes": 72143070,
+      "import_ms": 411.8,
       "import_ms_range": [
-        547.0,
-        1534.8
+        403.8,
+        1166.4
       ],
       "loc": 51,
-      "install_seconds": 0.4,
+      "install_seconds": 0.6,
       "tokens": {
         "n_requests": {
           "median": 2,
@@ -558,14 +558,14 @@
       "ok": true,
       "error": "",
       "n_deps": 69,
-      "install_bytes": 184002132,
-      "import_ms": 982.4,
+      "install_bytes": 184712335,
+      "import_ms": 688.9,
       "import_ms_range": [
-        978.8,
-        2623.1
+        672.0,
+        1873.1
       ],
       "loc": 47,
-      "install_seconds": 0.4,
+      "install_seconds": 0.8,
       "tokens": {
         "n_requests": {
           "median": 2,
@@ -702,11 +702,11 @@
       "ok": true,
       "error": "",
       "n_deps": 14,
-      "install_bytes": 19974403,
-      "import_ms": 380.8,
+      "install_bytes": 20008941,
+      "import_ms": 226.1,
       "import_ms_range": [
-        376.6,
-        784.4
+        225.3,
+        497.9
       ],
       "loc": 28,
       "install_seconds": 0.1,
@@ -846,14 +846,14 @@
       "ok": true,
       "error": "",
       "n_deps": 26,
-      "install_bytes": 42280031,
-      "import_ms": 503.4,
+      "install_bytes": 42800859,
+      "import_ms": 313.4,
       "import_ms_range": [
-        479.6,
-        1258.4
+        300.7,
+        832.6
       ],
       "loc": 46,
-      "install_seconds": 0.2,
+      "install_seconds": 0.3,
       "tokens": {
         "n_requests": {
           "median": 2,
@@ -990,14 +990,14 @@
       "ok": true,
       "error": "",
       "n_deps": 35,
-      "install_bytes": 70500584,
-      "import_ms": 301.1,
+      "install_bytes": 70672667,
+      "import_ms": 190.1,
       "import_ms_range": [
-        296.5,
-        946.9
+        189.2,
+        616.2
       ],
       "loc": 59,
-      "install_seconds": 0.2,
+      "install_seconds": 0.3,
       "tokens": {
         "n_requests": {
           "median": 2,
