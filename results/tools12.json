@@ -270,11 +270,11 @@
       "ok": true,
       "error": "",
       "n_deps": 119,
-      "install_bytes": 604964370,
-      "import_ms": 1111.6,
+      "install_bytes": 640371683,
+      "import_ms": 1509.8,
       "import_ms_range": [
-        1095.3,
-        1176.2
+        1466.0,
+        1542.1
       ],
       "loc": 51,
       "install_seconds": 0.0,
@@ -414,11 +414,11 @@
       "ok": true,
       "error": "",
       "n_deps": 44,
-      "install_bytes": 72143070,
-      "import_ms": 376.8,
+      "install_bytes": 72259247,
+      "import_ms": 462.7,
       "import_ms_range": [
-        374.3,
-        387.2
+        451.8,
+        466.8
       ],
       "loc": 51,
       "install_seconds": 0.0,
@@ -558,11 +558,11 @@
       "ok": true,
       "error": "",
       "n_deps": 69,
-      "install_bytes": 184712335,
-      "import_ms": 695.2,
+      "install_bytes": 184796707,
+      "import_ms": 788.4,
       "import_ms_range": [
-        670.8,
-        731.8
+        770.2,
+        794.2
       ],
       "loc": 47,
       "install_seconds": 0.0,
@@ -702,11 +702,11 @@
       "ok": true,
       "error": "",
       "n_deps": 14,
-      "install_bytes": 20008941,
-      "import_ms": 241.0,
+      "install_bytes": 20022879,
+      "import_ms": 281.5,
       "import_ms_range": [
-        233.0,
-        255.7
+        277.8,
+        298.2
       ],
       "loc": 28,
       "install_seconds": 0.0,
@@ -846,11 +846,11 @@
       "ok": true,
       "error": "",
       "n_deps": 26,
-      "install_bytes": 42800859,
-      "import_ms": 339.0,
+      "install_bytes": 43768298,
+      "import_ms": 437.7,
       "import_ms_range": [
-        335.1,
-        346.6
+        433.9,
+        443.0
       ],
       "loc": 46,
       "install_seconds": 0.0,
@@ -990,11 +990,11 @@
       "ok": true,
       "error": "",
       "n_deps": 35,
-      "install_bytes": 70672667,
-      "import_ms": 242.6,
+      "install_bytes": 70745232,
+      "import_ms": 240.6,
       "import_ms_range": [
-        196.8,
-        263.7
+        233.7,
+        248.8
       ],
       "loc": 59,
       "install_seconds": 0.0,

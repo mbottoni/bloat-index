@@ -25,13 +25,13 @@ One task. Two tools. `overhead tokens` is every token in the first request that 
 <!-- BEGIN:TABLE_MAIN -->
 | framework | deps | install | import | LOC | overhead tokens | overhead % | episode tokens |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [pydantic-ai](https://github.com/pydantic/pydantic-ai) | 26 | 43 MB | 313 ms | 46 | 114 | 93% | 286 |
-| [langchain + langgraph](https://github.com/langchain-ai/langchain) | 44 | 72 MB | 412 ms | 51 | 117 | 94% | 293 |
-| [openai (SDK only)](https://github.com/openai/openai-python) | 14 | 20 MB | 226 ms | 28 | 117 | 94% | 294 |
+| [pydantic-ai](https://github.com/pydantic/pydantic-ai) | 26 | 44 MB | 465 ms | 46 | 114 | 93% | 286 |
+| [langchain + langgraph](https://github.com/langchain-ai/langchain) | 44 | 72 MB | 458 ms | 51 | 117 | 94% | 293 |
+| [openai (SDK only)](https://github.com/openai/openai-python) | 14 | 20 MB | 302 ms | 28 | 117 | 94% | 294 |
 | [stdlib (urllib)](https://docs.python.org/3/library/urllib.request.html) | 0 | 0 | -- | 37 | 117 | 94% | 293 |
-| [llama-index](https://github.com/run-llama/llama_index) | 69 | 185 MB | 689 ms | 47 | 124 | 94% | 308 |
-| [crewai](https://github.com/crewAIInc/crewAI) | 119 | 605 MB | 1.35 s | 51 | 192 | 96% | 443 |
-| [smolagents](https://github.com/huggingface/smolagents) | 35 | 71 MB | 190 ms | 59 | 1,058 | 99% | 2,184 |
+| [llama-index](https://github.com/run-llama/llama_index) | 69 | 185 MB | 854 ms | 47 | 124 | 94% | 308 |
+| [crewai](https://github.com/crewAIInc/crewAI) | 119 | 640 MB | 1.45 s | 51 | 192 | 96% | 443 |
+| [smolagents](https://github.com/huggingface/smolagents) | 35 | 71 MB | 244 ms | 59 | 1,058 | 99% | 2,184 |
 <!-- END:TABLE_MAIN -->
 
 `episode tokens` is the whole run — the first request plus every turn re-sent afterwards.

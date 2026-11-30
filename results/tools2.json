@@ -270,14 +270,14 @@
       "ok": true,
       "error": "",
       "n_deps": 119,
-      "install_bytes": 604964370,
-      "import_ms": 1353.1,
+      "install_bytes": 640371683,
+      "import_ms": 1445.0,
       "import_ms_range": [
-        1300.0,
-        2808.3
+        1424.9,
+        3115.3
       ],
       "loc": 51,
-      "install_seconds": 2.0,
+      "install_seconds": 1.7,
       "tokens": {
         "n_requests": {
           "median": 2,
@@ -414,14 +414,14 @@
       "ok": true,
       "error": "",
       "n_deps": 44,
-      "install_bytes": 72143070,
-      "import_ms": 411.8,
+      "install_bytes": 72259247,
+      "import_ms": 458.3,
       "import_ms_range": [
-        403.8,
-        1166.4
+        448.7,
+        1315.7
       ],
       "loc": 51,
-      "install_seconds": 0.6,
+      "install_seconds": 0.5,
       "tokens": {
         "n_requests": {
           "median": 2,
@@ -558,14 +558,14 @@
       "ok": true,
       "error": "",
       "n_deps": 69,
-      "install_bytes": 184712335,
-      "import_ms": 688.9,
+      "install_bytes": 184796707,
+      "import_ms": 854.5,
       "import_ms_range": [
-        672.0,
-        1873.1
+        817.7,
+        2233.3
       ],
       "loc": 47,
-      "install_seconds": 0.8,
+      "install_seconds": 0.6,
       "tokens": {
         "n_requests": {
           "median": 2,
@@ -702,11 +702,11 @@
       "ok": true,
       "error": "",
       "n_deps": 14,
-      "install_bytes": 20008941,
-      "import_ms": 226.1,
+      "install_bytes": 20022879,
+      "import_ms": 301.6,
       "import_ms_range": [
-        225.3,
-        497.9
+        295.1,
+        643.4
       ],
       "loc": 28,
       "install_seconds": 0.1,
@@ -846,11 +846,11 @@
       "ok": true,
       "error": "",
       "n_deps": 26,
-      "install_bytes": 42800859,
-      "import_ms": 313.4,
+      "install_bytes": 43768298,
+      "import_ms": 465.3,
       "import_ms_range": [
-        300.7,
-        832.6
+        454.4,
+        1199.9
       ],
       "loc": 46,
       "install_seconds": 0.3,
@@ -990,14 +990,14 @@
       "ok": true,
       "error": "",
       "n_deps": 35,
-      "install_bytes": 70672667,
-      "import_ms": 190.1,
+      "install_bytes": 70745232,
+      "import_ms": 243.5,
       "import_ms_range": [
-        189.2,
-        616.2
+        241.1,
+        798.0
       ],
       "loc": 59,
-      "install_seconds": 0.3,
+      "install_seconds": 0.2,
       "tokens": {
         "n_requests": {
           "median": 2,
